@@ -1,0 +1,59 @@
+
+
+
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+
+main{
+  width: 100%;
+  /* height: 70vh; */
+  background-image: url(https://images.unsplash.com/photo-1761872936204-07e2bbe1990b?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  padding: 50px;
+}
+
+main h1{
+  color: white;
+}
+
+form{
+  background-color: rgba(128, 0, 128, 0.638);
+  width: 300px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: center;
+}
+
+
+.inputGroup{
+  background-color: white;
+  padding: 3px;
+}
+
+.inputGroup input{
+  border: none;
+  outline: none;
+}
+
+form button{
+ padding: 3px 7px;
+ background-color: rgb(224, 79, 161);
+ color: rgb(0, 0, 0);
+ border: none;
+ 
+}
+
